@@ -1,0 +1,88 @@
+.main7{
+   width: 100%;
+    max-width: 900px;
+    height: 80px;
+    
+    display: flex;
+    flex-direction: row;
+    
+}
+.main71{
+    display: flex;
+      flex: 1;
+    flex-direction: row;
+    margin: 20px 13px ;
+    
+}
+.main711{
+    display: flex;
+      flex: 1;
+      flex-direction: row;
+      justify-content: start;
+      align-items: center;
+
+
+}
+
+.main711 img{
+    display: flex;
+    height: 70%;
+    width: 10%;
+}
+.main711 p{
+    display: flex;
+
+    font-size: 18px;
+}
+
+.main72{
+    display: flex;
+      flex: 1;  
+      flex-direction: column;
+      justify-content: center;
+     align-items: end;
+    
+}
+.main721{
+    display: flex;
+      flex: 1;  
+     border: 1px solid black;
+     margin: 30px 13px ;
+    border-radius: 15px;
+    flex-direction: row;
+    justify-content: center;
+     align-items: center;
+}
+.main7211{
+    display: flex;
+      flex: 5;  
+     border: 1px solid black;
+     justify-content: center;
+     align-items: center;
+     border: none;
+     
+}
+.main7211 input{
+    flex:1;
+    height: 44.5px;
+    border-radius: 15px;
+    display: flex;
+    text-align: center;
+    border: none;
+    margin: 0px;
+}
+
+.main7212{
+    display: flex;
+      flex: 1;  
+     border: 1px solid black;
+     border: none;
+     justify-content: start;
+    
+}
+.main7212 p{
+    display: flex;
+      flex: 1;
+      
+    
+}
